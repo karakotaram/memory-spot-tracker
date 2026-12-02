@@ -1189,3 +1189,10 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-12-01,DDR4 8Gb (1Gx8) 3200,dram,73.0000,24.0000,42.2500,-0.42,trendforce
 2026-12-01,DDR4 8Gb (1Gx8) eTT,dram,5.5000,5.0000,5.2700,-0.38,trendforce
 2026-12-01,DDR3 4Gb 512Mx8 1600/1866,dram,22.5000,9.1500,13.7650,0.00,trendforce
+2026-12-02,DDR5 16Gb (2Gx8) 4800/5600,dram,71.0000,42.5000,59.0000,-0.73,trendforce
+2026-12-02,DDR5 16Gb (2Gx8) eTT,dram,32.0000,30.5000,30.9000,-0.16,trendforce
+2026-12-02,DDR4 16Gb (2Gx8) 3200,dram,105.0000,41.5000,74.8750,-1.16,trendforce
+2026-12-02,DDR4 16Gb (2Gx8) eTT,dram,12.5000,10.5000,11.9500,-0.62,trendforce
+2026-12-02,DDR4 8Gb (1Gx8) 3200,dram,73.0000,24.0000,41.5710,-1.17,trendforce
+2026-12-02,DDR4 8Gb (1Gx8) eTT,dram,5.4500,4.9000,5.1900,-1.33,trendforce
+2026-12-02,DDR3 4Gb 512Mx8 1600/1866,dram,22.5000,9.1500,13.7650,0.00,trendforce
