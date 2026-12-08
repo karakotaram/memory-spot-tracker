@@ -265,3 +265,10 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-11-23,512Gb TLC,nand,19.0000,11.8000,13.7860,-3.18,trendforce
 2026-11-23,256Gb TLC,nand,20.0000,16.8000,18.1420,0.00,trendforce
 2026-11-23,128Gb TLC,nand,15.0000,8.0000,9.9670,0.00,trendforce
+2026-11-30,SLC 2Gb 256MBx8,nand,4.7500,4.4500,4.5950,0.59,trendforce
+2026-11-30,SLC 1Gb 128MBx8,nand,3.6500,2.9000,3.3380,0.60,trendforce
+2026-11-30,MLC 64Gb 8GBx8,nand,55.0000,42.0000,44.9020,0.42,trendforce
+2026-11-30,MLC 32Gb 4GBx8,nand,24.0000,20.5000,21.0670,0.80,trendforce
+2026-11-30,512Gb TLC,nand,16.0000,10.5000,12.6590,-8.18,trendforce
+2026-11-30,256Gb TLC,nand,18.0000,14.5000,16.6460,-8.25,trendforce
+2026-11-30,128Gb TLC,nand,15.0000,8.0000,9.9670,0.00,trendforce
