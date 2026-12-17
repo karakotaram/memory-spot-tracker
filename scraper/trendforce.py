@@ -25,8 +25,15 @@ HEADERS = {
 }
 
 # Tables we want to scrape, identified by the text in their price-title div
-DRAM_TABLES = {"DRAM Spot Price"}
+DRAM_TABLES = {"DRAM Spot Price", "Module Spot Price"}
 NAND_TABLES = {"NAND Flash Spot Price", "Wafer Spot Price"}
+
+# Optional per-table product allowlists. Tables not listed here keep every row.
+# Module Spot Price (updated weekly) also lists DDR5/DDR4 UDIMMs; we only track the
+# server module, the most direct enterprise DRAM spot quote on the page.
+TABLE_PRODUCT_FILTERS = {
+    "Module Spot Price": {"DDR5 RDIMM 32GB 4800/5600"},
+}
 
 
 def _normalize_product_name(raw: str) -> str:
@@ -150,6 +157,9 @@ def _scrape_page(url: str, target_tables: set[str], category: str) -> list[Price
             continue
 
         section_records = _scrape_table(table, date, category)
+        for table_name, allowed in TABLE_PRODUCT_FILTERS.items():
+            if table_name in title:
+                section_records = [r for r in section_records if r.product in allowed]
         logger.info(f"Scraped {len(section_records)} records from '{title}' (date: {date})")
         records.extend(section_records)
 

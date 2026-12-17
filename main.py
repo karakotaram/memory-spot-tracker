@@ -34,24 +34,28 @@ def _ensure_csv(path: Path):
             f.write(PriceRecord.csv_header() + "\n")
 
 
-def _existing_dates(path: Path) -> set[str]:
-    """Get all dates already in a CSV file."""
-    dates = set()
+def _existing_keys(path: Path) -> set[tuple[str, str]]:
+    """Get all (date, product) pairs already in a CSV file."""
+    keys = set()
     if not path.exists():
-        return dates
+        return keys
     with open(path, "r") as f:
         reader = csv.DictReader(f)
         for row in reader:
-            dates.add(row["date"])
-    return dates
+            keys.add((row["date"], row["product"]))
+    return keys
 
 
 def _append_records(path: Path, records: list[PriceRecord]):
-    """Append records to CSV, skipping dates that already exist."""
-    _ensure_csv(path)
-    existing = _existing_dates(path)
+    """Append records to CSV, skipping (date, product) pairs that already exist.
 
-    new_records = [r for r in records if r.date not in existing]
+    Keyed on (date, product) rather than date alone because weekly tables (e.g. Module
+    Spot Price) can carry a date that already has daily chip rows in the same file.
+    """
+    _ensure_csv(path)
+    existing = _existing_keys(path)
+
+    new_records = [r for r in records if (r.date, r.product) not in existing]
     if not new_records:
         logger.info(f"No new records to append to {path.name}")
         return 0
