@@ -1,4 +1,8 @@
 date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
+2025-12-15,DDR5 RDIMM 32GB 4800/5600,dram,,,440.0000,0.00,dramexchange_chart_digitized
+2025-12-22,DDR5 RDIMM 32GB 4800/5600,dram,,,451.0000,2.50,dramexchange_chart_digitized
+2025-12-29,DDR5 RDIMM 32GB 4800/5600,dram,,,462.0000,2.44,dramexchange_chart_digitized
+2026-01-05,DDR5 RDIMM 32GB 4800/5600,dram,,,481.0000,4.11,dramexchange_chart_digitized
 2026-01-12,DDR3 4Gb 512Mx8 1600/1866,dram,4.8000,3.5500,4.2320,1.37,trendforce
 2026-01-12,DDR4 16Gb (2Gx8) eTT,dram,13.5000,11.0000,12.5000,0.00,trendforce
 2026-01-12,DDR4 16Gb (2Gx8)3200,dram,83.0000,26.0000,71.5000,0.70,trendforce
@@ -6,6 +10,11 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-01-12,DDR4 8Gb (1Gx8) eTT,dram,6.2000,5.0000,5.9290,0.00,trendforce
 2026-01-12,DDR5 16G (2Gx8) 4800/5600,dram,45.0000,23.5000,32.5000,2.26,trendforce
 2026-01-12,DDR5 16Gb (2Gx8) eTT,dram,19.0000,17.0000,18.2000,1.11,trendforce
+2026-01-12,DDR5 RDIMM 32GB 4800/5600,dram,,,542.0000,12.68,dramexchange_chart_digitized
+2026-01-19,DDR5 RDIMM 32GB 4800/5600,dram,,,710.0000,31.00,dramexchange_chart_digitized
+2026-01-26,DDR5 RDIMM 32GB 4800/5600,dram,,,840.0000,18.31,dramexchange_chart_digitized
+2026-02-02,DDR5 RDIMM 32GB 4800/5600,dram,,,873.0000,3.93,dramexchange_chart_digitized
+2026-02-09,DDR5 RDIMM 32GB 4800/5600,dram,,,888.0000,1.72,dramexchange_chart_digitized
 2026-02-13,DDR3 4Gb 512Mx8 1600/1866,dram,5.8000,4.6000,5.5450,0.00,trendforce
 2026-02-13,DDR4 16Gb (2Gx8) 3200,dram,91.5000,25.0000,78.4090,0.82,trendforce
 2026-02-13,DDR4 16Gb (2Gx8) eTT,dram,14.0000,12.5000,13.3250,0.09,trendforce
@@ -13,6 +22,8 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-02-13,DDR4 8Gb (1Gx8) eTT,dram,7.8500,5.7500,6.6550,0.00,trendforce
 2026-02-13,DDR5 16Gb (2Gx8) 4800/5600,dram,53.0000,25.0000,38.0670,0.09,trendforce
 2026-02-13,DDR5 16Gb (2Gx8) eTT,dram,21.2000,18.8000,20.0000,0.50,trendforce
+2026-02-23,DDR5 RDIMM 32GB 4800/5600,dram,,,894.0000,0.68,dramexchange_chart_digitized
+2026-03-02,DDR5 RDIMM 32GB 4800/5600,dram,,,904.0000,1.12,dramexchange_chart_digitized
 2026-03-03,DDR3 4Gb 512Mx8 1600/1866,dram,6.3000,4.8000,5.7890,1.92,trendforce
 2026-03-03,DDR4 16Gb (2Gx8) 3200,dram,85.0000,25.5000,77.3550,-0.94,trendforce
 2026-03-03,DDR4 16Gb (2Gx8) eTT,dram,14.5000,12.5000,13.6630,-0.09,trendforce
@@ -20,6 +31,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-03-03,DDR4 8Gb (1Gx8) eTT,dram,8.1000,5.7500,6.9110,-0.04,trendforce
 2026-03-03,DDR5 16Gb (2Gx8) 4800/5600,dram,51.0000,25.0000,39.1670,-0.42,trendforce
 2026-03-03,DDR5 16Gb (2Gx8) eTT,dram,22.5000,20.0000,20.7000,0.00,trendforce
+2026-03-09,DDR5 RDIMM 32GB 4800/5600,dram,,,914.0000,1.11,dramexchange_chart_digitized
 2026-03-13,DDR3 4Gb 512Mx8 1600/1866,dram,7.6000,5.3000,6.4380,0.89,trendforce
 2026-03-13,DDR4 16Gb (2Gx8) 3200,dram,88.0000,26.0000,77.2500,-0.09,trendforce
 2026-03-13,DDR4 16Gb (2Gx8) eTT,dram,14.8000,13.0000,13.7500,0.00,trendforce
@@ -27,6 +39,8 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-03-13,DDR4 8Gb (1Gx8) eTT,dram,8.0500,5.7500,6.8990,-0.10,trendforce
 2026-03-13,DDR5 16Gb (2Gx8) 4800/5600,dram,51.0000,25.3000,39.3330,0.42,trendforce
 2026-03-13,DDR5 16Gb (2Gx8) eTT,dram,23.3000,20.0000,21.1500,0.00,trendforce
+2026-03-16,DDR5 RDIMM 32GB 4800/5600,dram,,,921.0000,0.77,dramexchange_chart_digitized
+2026-03-23,DDR5 RDIMM 32GB 4800/5600,dram,,,928.0000,0.76,dramexchange_chart_digitized
 2026-03-25,DDR3 4Gb 512Mx8 1600/1866,dram,9.1000,5.4000,7.2250,1.40,trendforce
 2026-03-25,DDR4 16Gb (2Gx8) 3200,dram,88.0000,26.0000,75.7270,-0.45,trendforce
 2026-03-25,DDR4 16Gb (2Gx8) eTT,dram,15.0000,12.9000,13.6250,0.00,trendforce
@@ -41,6 +55,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-03-30,DDR4 8Gb (1Gx8) eTT,dram,8.0000,5.8000,6.8520,0.00,trendforce
 2026-03-30,DDR5 16Gb (2Gx8) 4800/5600,dram,48.0000,25.8000,37.4580,0.00,trendforce
 2026-03-30,DDR5 16Gb (2Gx8) eTT,dram,23.8000,20.6000,21.4500,0.00,trendforce
+2026-03-30,DDR5 RDIMM 32GB 4800/5600,dram,,,939.0000,1.19,dramexchange_chart_digitized
 2026-04-02,DDR5 16Gb (2Gx8) 4800/5600,dram,48.0000,25.8000,37.0000,-0.18,trendforce
 2026-04-02,DDR5 16Gb (2Gx8) eTT,dram,23.8000,20.6000,21.3000,-0.47,trendforce
 2026-04-02,DDR4 16Gb (2Gx8) 3200,dram,90.0000,26.2000,73.3180,-0.92,trendforce
@@ -55,6 +70,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-04-03,DDR4 8Gb (1Gx8) 3200,dram,48.5000,12.0000,33.6000,-0.18,trendforce
 2026-04-03,DDR4 8Gb (1Gx8) eTT,dram,7.9500,5.6000,6.7300,-0.53,trendforce
 2026-04-03,DDR3 4Gb 512Mx8 1600/1866,dram,9.6500,5.5000,7.7000,0.98,trendforce
+2026-04-06,DDR5 RDIMM 32GB 4800/5600,dram,,,936.0000,-0.32,dramexchange_chart_digitized
 2026-04-07,DDR5 16Gb (2Gx8) 4800/5600,dram,48.5000,26.2000,37.0000,0.00,trendforce
 2026-04-07,DDR5 16Gb (2Gx8) eTT,dram,24.0000,20.5000,21.2500,0.00,trendforce
 2026-04-07,DDR4 16Gb (2Gx8) 3200,dram,89.0000,26.5000,73.0360,-0.08,trendforce
@@ -90,6 +106,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-04-13,DDR4 8Gb (1Gx8) 3200,dram,49.3000,13.2000,33.4000,0.00,trendforce
 2026-04-13,DDR4 8Gb (1Gx8) eTT,dram,7.5000,5.4000,6.6100,-0.30,trendforce
 2026-04-13,DDR3 4Gb 512Mx8 1600/1866,dram,10.0000,5.5000,7.8000,0.65,trendforce
+2026-04-13,DDR5 RDIMM 32GB 4800/5600,dram,,,977.0000,4.38,dramexchange_chart_digitized
 2026-04-14,DDR5 16Gb (2Gx8) 4800/5600,dram,49.0000,26.5000,37.2000,0.27,trendforce
 2026-04-14,DDR5 16Gb (2Gx8) eTT,dram,24.0000,20.4000,21.3000,0.00,trendforce
 2026-04-14,DDR4 16Gb (2Gx8) 3200,dram,87.5000,28.0000,70.7270,-0.64,trendforce
@@ -125,6 +142,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-04-20,DDR4 8Gb (1Gx8) 3200,dram,51.0000,15.0000,33.0000,0.00,trendforce
 2026-04-20,DDR4 8Gb (1Gx8) eTT,dram,7.0000,5.1000,6.3900,-0.62,trendforce
 2026-04-20,DDR3 4Gb 512Mx8 1600/1866,dram,10.2000,5.2000,8.0750,0.62,trendforce
+2026-04-20,DDR5 RDIMM 32GB 4800/5600,dram,,,974.0000,-0.31,dramexchange_chart_digitized
 2026-04-21,DDR5 16Gb (2Gx8) 4800/5600,dram,50.0000,28.5000,38.8330,0.43,trendforce
 2026-04-21,DDR5 16Gb (2Gx8) eTT,dram,24.5000,20.8000,21.9000,0.46,trendforce
 2026-04-21,DDR4 16Gb (2Gx8) 3200,dram,85.0000,29.5000,67.5000,-1.53,trendforce
@@ -160,6 +178,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-04-27,DDR4 8Gb (1Gx8) 3200,dram,51.0000,15.2000,32.5000,0.00,trendforce
 2026-04-27,DDR4 8Gb (1Gx8) eTT,dram,6.5000,4.9000,6.0000,-0.83,trendforce
 2026-04-27,DDR3 4Gb 512Mx8 1600/1866,dram,10.5000,5.1000,8.1750,0.62,trendforce
+2026-04-27,DDR5 RDIMM 32GB 4800/5600,dram,,,965.0000,-0.92,dramexchange_chart_digitized
 2026-04-28,DDR5 16Gb (2Gx8) 4800/5600,dram,50.8000,28.5500,38.5000,0.17,trendforce
 2026-04-28,DDR5 16Gb (2Gx8) eTT,dram,24.8000,21.0000,22.0000,0.46,trendforce
 2026-04-28,DDR4 16Gb (2Gx8) 3200,dram,78.0000,30.3000,62.3910,-1.24,trendforce
@@ -188,6 +207,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-05-04,DDR4 8Gb (1Gx8) 3200,dram,51.5000,15.4000,32.4000,-0.25,trendforce
 2026-05-04,DDR4 8Gb (1Gx8) eTT,dram,6.3000,4.5000,5.7600,-1.03,trendforce
 2026-05-04,DDR3 4Gb 512Mx8 1600/1866,dram,10.6000,5.2000,8.4500,0.90,trendforce
+2026-05-04,DDR5 RDIMM 32GB 4800/5600,dram,,,965.0000,0.00,dramexchange_chart_digitized
 2026-05-06,DDR5 16Gb (2Gx8) 4800/5600,dram,51.0000,28.0000,38.8330,0.00,trendforce
 2026-05-06,DDR5 16Gb (2Gx8) eTT,dram,24.8000,21.0000,22.0000,0.00,trendforce
 2026-05-06,DDR4 16Gb (2Gx8) 3200,dram,74.0000,30.6000,59.1140,-1.62,trendforce
@@ -216,6 +236,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-05-11,DDR4 8Gb (1Gx8) 3200,dram,52.8000,16.2000,32.3000,0.62,trendforce
 2026-05-11,DDR4 8Gb (1Gx8) eTT,dram,5.6000,3.7500,5.2710,-1.81,trendforce
 2026-05-11,DDR3 4Gb 512Mx8 1600/1866,dram,11.0000,5.4500,8.7750,0.57,trendforce
+2026-05-11,DDR5 RDIMM 32GB 4800/5600,dram,,,979.0000,1.45,dramexchange_chart_digitized
 2026-05-12,DDR5 16Gb (2Gx8) 4800/5600,dram,52.0000,29.5000,40.2670,0.17,trendforce
 2026-05-12,DDR5 16Gb (2Gx8) eTT,dram,25.0000,21.6000,22.1000,0.00,trendforce
 2026-05-12,DDR4 16Gb (2Gx8) 3200,dram,70.0000,32.5000,58.4760,0.00,trendforce
@@ -251,6 +272,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-05-18,DDR4 8Gb (1Gx8) 3200,dram,53.0000,16.4000,32.0000,0.00,trendforce
 2026-05-18,DDR4 8Gb (1Gx8) eTT,dram,5.5000,4.1500,4.9500,-1.14,trendforce
 2026-05-18,DDR3 4Gb 512Mx8 1600/1866,dram,11.5000,5.5000,8.9880,0.00,trendforce
+2026-05-18,DDR5 RDIMM 32GB 4800/5600,dram,,,1020.0000,4.19,dramexchange_chart_digitized
 2026-05-19,DDR5 16Gb (2Gx8) 4800/5600,dram,53.0000,29.8000,41.1000,-0.41,trendforce
 2026-05-19,DDR5 16Gb (2Gx8) eTT,dram,24.6000,22.0000,22.5000,0.00,trendforce
 2026-05-19,DDR4 16Gb (2Gx8) 3200,dram,70.0000,33.5000,58.9050,0.94,trendforce
@@ -286,6 +308,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-05-25,DDR4 8Gb (1Gx8) 3200,dram,53.5000,16.5000,33.5000,0.60,trendforce
 2026-05-25,DDR4 8Gb (1Gx8) eTT,dram,5.4000,4.2500,4.8640,0.00,trendforce
 2026-05-25,DDR3 4Gb 512Mx8 1600/1866,dram,11.5000,5.5000,9.1630,0.00,trendforce
+2026-05-25,DDR5 RDIMM 32GB 4800/5600,dram,,,1038.0000,1.76,dramexchange_chart_digitized
 2026-05-29,DDR5 16Gb (2Gx8) 4800/5600,dram,52.6000,30.0000,41.9000,0.16,trendforce
 2026-05-29,DDR5 16Gb (2Gx8) eTT,dram,24.7000,22.0000,22.5000,0.00,trendforce
 2026-05-29,DDR4 16Gb (2Gx8) 3200,dram,71.2000,34.0000,61.9520,0.58,trendforce
@@ -300,6 +323,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-06-01,DDR4 8Gb (1Gx8) 3200,dram,53.5000,17.0000,34.5000,1.17,trendforce
 2026-06-01,DDR4 8Gb (1Gx8) eTT,dram,5.5000,4.5000,4.8820,0.43,trendforce
 2026-06-01,DDR3 4Gb 512Mx8 1600/1866,dram,12.2000,5.5500,9.4750,0.80,trendforce
+2026-06-01,DDR5 RDIMM 32GB 4800/5600,dram,,,1083.0000,4.34,dramexchange_chart_digitized
 2026-06-02,DDR5 16Gb (2Gx8) 4800/5600,dram,53.0000,30.5000,42.5670,0.71,trendforce
 2026-06-02,DDR5 16Gb (2Gx8) eTT,dram,25.0000,21.8000,22.6000,0.44,trendforce
 2026-06-02,DDR4 16Gb (2Gx8) 3200,dram,74.0000,34.5000,63.0000,0.60,trendforce
@@ -335,6 +359,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-06-08,DDR4 8Gb (1Gx8) 3200,dram,55.0000,17.2000,35.7000,0.56,trendforce
 2026-06-08,DDR4 8Gb (1Gx8) eTT,dram,5.2000,4.1000,4.7500,-0.90,trendforce
 2026-06-08,DDR3 4Gb 512Mx8 1600/1866,dram,14.5000,5.8000,10.1670,1.42,trendforce
+2026-06-08,DDR5 RDIMM 32GB 4800/5600,dram,,,1240.0000,14.50,dramexchange_chart_digitized
 2026-06-09,DDR5 16Gb (2Gx8) 4800/5600,dram,55.5000,31.0000,44.0000,0.99,trendforce
 2026-06-09,DDR5 16Gb (2Gx8) eTT,dram,25.2000,21.7000,22.8000,0.44,trendforce
 2026-06-09,DDR4 16Gb (2Gx8) 3200,dram,76.0000,34.6000,64.8750,0.78,trendforce
@@ -370,6 +395,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-06-15,DDR4 8Gb (1Gx8) 3200,dram,56.0000,18.8000,35.8000,-0.28,trendforce
 2026-06-15,DDR4 8Gb (1Gx8) eTT,dram,5.1000,3.9000,4.6000,-0.93,trendforce
 2026-06-15,DDR3 4Gb 512Mx8 1600/1866,dram,16.0000,6.2000,10.7430,0.68,trendforce
+2026-06-15,DDR5 RDIMM 32GB 4800/5600,dram,,,1280.0000,3.23,dramexchange_chart_digitized
 2026-06-16,DDR5 16Gb (2Gx8) 4800/5600,dram,57.0000,30.5000,45.2330,0.52,trendforce
 2026-06-16,DDR5 16Gb (2Gx8) eTT,dram,25.0000,22.0000,23.2000,0.87,trendforce
 2026-06-16,DDR4 16Gb (2Gx8) 3200,dram,80.0000,37.5000,68.1250,0.93,trendforce
@@ -398,6 +424,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-06-22,DDR4 8Gb (1Gx8) 3200,dram,55.5000,19.0000,35.9000,0.00,trendforce
 2026-06-22,DDR4 8Gb (1Gx8) eTT,dram,4.8500,3.8000,4.4070,-0.97,trendforce
 2026-06-22,DDR3 4Gb 512Mx8 1600/1866,dram,16.5000,6.6000,11.1520,1.60,trendforce
+2026-06-22,DDR5 RDIMM 32GB 4800/5600,dram,,,1335.0000,4.30,dramexchange_chart_exact
 2026-06-23,DDR5 16Gb (2Gx8) 4800/5600,dram,59.5000,31.0000,46.5000,0.72,trendforce
 2026-06-23,DDR5 16Gb (2Gx8) eTT,dram,25.2000,22.1000,23.5000,0.00,trendforce
 2026-06-23,DDR4 16Gb (2Gx8) 3200,dram,85.0000,38.0000,70.6340,1.27,trendforce
@@ -433,6 +460,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-06-29,DDR4 8Gb (1Gx8) 3200,dram,56.0000,19.6000,36.0000,0.00,trendforce
 2026-06-29,DDR4 8Gb (1Gx8) eTT,dram,4.8000,3.8500,4.2790,-0.49,trendforce
 2026-06-29,DDR3 4Gb 512Mx8 1600/1866,dram,16.5000,7.5000,11.7620,1.65,trendforce
+2026-06-29,DDR5 RDIMM 32GB 4800/5600,dram,,,1379.0000,3.30,dramexchange_chart_digitized
 2026-06-30,DDR5 16Gb (2Gx8) 4800/5600,dram,61.0000,31.5000,46.8330,0.21,trendforce
 2026-06-30,DDR5 16Gb (2Gx8) eTT,dram,25.3000,22.1000,23.5000,0.00,trendforce
 2026-06-30,DDR4 16Gb (2Gx8) 3200,dram,92.0000,39.1000,73.7440,1.04,trendforce
@@ -468,6 +496,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-07-06,DDR4 8Gb (1Gx8) 3200,dram,61.0000,19.7000,36.7400,0.55,trendforce
 2026-07-06,DDR4 8Gb (1Gx8) eTT,dram,4.5000,3.7500,4.1140,-1.37,trendforce
 2026-07-06,DDR3 4Gb 512Mx8 1600/1866,dram,17.0000,8.5000,12.6750,1.60,trendforce
+2026-07-06,DDR5 RDIMM 32GB 4800/5600,dram,,,1476.0000,7.03,dramexchange_chart_digitized
 2026-07-07,DDR5 16Gb (2Gx8) 4800/5600,dram,61.2000,31.5000,47.0670,0.14,trendforce
 2026-07-07,DDR5 16Gb (2Gx8) eTT,dram,25.0000,22.3000,23.3000,0.00,trendforce
 2026-07-07,DDR4 16Gb (2Gx8) 3200,dram,96.0000,39.3000,77.1750,0.72,trendforce
@@ -503,6 +532,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-07-13,DDR4 8Gb (1Gx8) 3200,dram,65.0000,19.8000,38.5000,1.85,trendforce
 2026-07-13,DDR4 8Gb (1Gx8) eTT,dram,4.4500,3.9500,4.2140,0.00,trendforce
 2026-07-13,DDR3 4Gb 512Mx8 1600/1866,dram,17.8000,8.8000,12.9500,0.19,trendforce
+2026-07-13,DDR5 RDIMM 32GB 4800/5600,dram,,,1549.0000,4.95,dramexchange_chart_digitized
 2026-07-14,DDR5 16Gb (2Gx8) 4800/5600,dram,64.0000,31.8000,48.5000,0.35,trendforce
 2026-07-14,DDR5 16Gb (2Gx8) eTT,dram,26.0000,22.6000,23.6000,0.00,trendforce
 2026-07-14,DDR4 16Gb (2Gx8) 3200,dram,98.0000,39.4000,78.3750,0.32,trendforce
@@ -538,6 +568,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-07-20,DDR4 8Gb (1Gx8) 3200,dram,71.0000,20.0000,40.8000,0.74,trendforce
 2026-07-20,DDR4 8Gb (1Gx8) eTT,dram,4.4500,3.9000,4.2160,0.05,trendforce
 2026-07-20,DDR3 4Gb 512Mx8 1600/1866,dram,18.0000,8.8500,13.1750,0.00,trendforce
+2026-07-20,DDR5 RDIMM 32GB 4800/5600,dram,,,1558.0000,0.58,dramexchange_chart_digitized
 2026-07-21,DDR5 16Gb (2Gx8) 4800/5600,dram,65.0000,32.5000,50.0670,0.60,trendforce
 2026-07-21,DDR5 16Gb (2Gx8) eTT,dram,26.0000,22.7000,23.6200,0.00,trendforce
 2026-07-21,DDR4 16Gb (2Gx8) 3200,dram,100.0000,40.1000,81.2000,0.93,trendforce
@@ -573,6 +604,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-07-27,DDR4 8Gb (1Gx8) 3200,dram,75.0000,20.1000,42.0770,-0.16,trendforce
 2026-07-27,DDR4 8Gb (1Gx8) eTT,dram,4.4500,3.8800,4.2140,-0.05,trendforce
 2026-07-27,DDR3 4Gb 512Mx8 1600/1866,dram,20.5000,9.2000,13.5950,1.24,trendforce
+2026-07-27,DDR5 RDIMM 32GB 4800/5600,dram,,,1551.0000,-0.45,dramexchange_chart_digitized
 2026-07-28,DDR5 16Gb (2Gx8) 4800/5600,dram,67.0000,32.8000,50.9330,0.20,trendforce
 2026-07-28,DDR5 16Gb (2Gx8) eTT,dram,25.8000,22.7500,23.6300,0.04,trendforce
 2026-07-28,DDR4 16Gb (2Gx8) 3200,dram,107.0000,40.3000,85.0000,0.58,trendforce
@@ -608,6 +640,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-08-03,DDR4 8Gb (1Gx8) 3200,dram,74.5000,20.4000,42.1120,0.00,trendforce
 2026-08-03,DDR4 8Gb (1Gx8) eTT,dram,4.4000,3.9000,4.2100,0.00,trendforce
 2026-08-03,DDR3 4Gb 512Mx8 1600/1866,dram,20.8000,9.3000,13.8380,0.20,trendforce
+2026-08-03,DDR5 RDIMM 32GB 4800/5600,dram,,,1570.0000,1.23,dramexchange_chart_digitized
 2026-08-04,DDR5 16Gb (2Gx8) 4800/5600,dram,68.0000,32.9000,51.3330,0.00,trendforce
 2026-08-04,DDR5 16Gb (2Gx8) eTT,dram,26.0000,22.7000,23.6400,0.04,trendforce
 2026-08-04,DDR4 16Gb (2Gx8) 3200,dram,111.0000,40.5000,85.9510,0.29,trendforce
@@ -636,6 +669,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-08-10,DDR4 8Gb (1Gx8) 3200,dram,74.0000,20.6000,42.4500,0.00,trendforce
 2026-08-10,DDR4 8Gb (1Gx8) eTT,dram,4.4000,3.8500,4.2080,0.00,trendforce
 2026-08-10,DDR3 4Gb 512Mx8 1600/1866,dram,20.6000,9.5000,14.0240,0.34,trendforce
+2026-08-10,DDR5 RDIMM 32GB 4800/5600,dram,,,1586.0000,1.02,dramexchange_chart_digitized
 2026-08-11,DDR5 16Gb (2Gx8) 4800/5600,dram,68.2000,33.0000,52.1330,0.71,trendforce
 2026-08-11,DDR5 16Gb (2Gx8) eTT,dram,25.8000,22.6000,23.6400,0.00,trendforce
 2026-08-11,DDR4 16Gb (2Gx8) 3200,dram,114.0000,40.8000,86.8660,0.14,trendforce
@@ -671,6 +705,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-08-17,DDR4 8Gb (1Gx8) 3200,dram,74.5000,21.4000,42.8950,0.42,trendforce
 2026-08-17,DDR4 8Gb (1Gx8) eTT,dram,4.4200,3.8800,4.2290,0.24,trendforce
 2026-08-17,DDR3 4Gb 512Mx8 1600/1866,dram,20.2000,9.6000,13.9820,0.03,trendforce
+2026-08-17,DDR5 RDIMM 32GB 4800/5600,dram,,,1606.0000,1.26,dramexchange_chart_digitized
 2026-08-18,DDR5 16Gb (2Gx8) 4800/5600,dram,68.5000,34.2000,52.7330,0.00,trendforce
 2026-08-18,DDR5 16Gb (2Gx8) eTT,dram,25.4000,22.7000,23.6500,0.00,trendforce
 2026-08-18,DDR4 16Gb (2Gx8) 3200,dram,116.0000,40.5000,89.4270,0.55,trendforce
@@ -706,6 +741,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-08-24,DDR4 8Gb (1Gx8) 3200,dram,74.0000,23.5000,43.2880,0.00,trendforce
 2026-08-24,DDR4 8Gb (1Gx8) eTT,dram,4.5000,3.8800,4.2620,0.38,trendforce
 2026-08-24,DDR3 4Gb 512Mx8 1600/1866,dram,20.2000,9.6000,13.9470,0.00,trendforce
+2026-08-24,DDR5 RDIMM 32GB 4800/5600,dram,,,1670.0000,3.99,dramexchange_chart_digitized
 2026-08-25,DDR5 16Gb (2Gx8) 4800/5600,dram,68.5000,37.0000,54.1670,0.00,trendforce
 2026-08-25,DDR5 16Gb (2Gx8) eTT,dram,25.3000,22.7500,23.7500,0.00,trendforce
 2026-08-25,DDR4 16Gb (2Gx8) 3200,dram,116.0000,42.0000,90.5610,-0.83,trendforce
@@ -741,6 +777,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-08-31,DDR4 8Gb (1Gx8) 3200,dram,76.0000,23.8000,44.3670,0.40,trendforce
 2026-08-31,DDR4 8Gb (1Gx8) eTT,dram,5.2000,4.2000,4.5070,1.44,trendforce
 2026-08-31,DDR3 4Gb 512Mx8 1600/1866,dram,20.0000,9.7000,13.8540,-0.21,trendforce
+2026-08-31,DDR5 RDIMM 32GB 4800/5600,dram,,,1800.0000,7.78,dramexchange_chart_digitized
 2026-09-01,DDR5 16Gb (2Gx8) 4800/5600,dram,67.5000,37.2000,54.0830,0.31,trendforce
 2026-09-01,DDR5 16Gb (2Gx8) eTT,dram,25.0000,22.7000,23.9000,0.42,trendforce
 2026-09-01,DDR4 16Gb (2Gx8) 3200,dram,117.0000,42.2000,92.0240,0.27,trendforce
@@ -776,6 +813,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-09-07,DDR4 8Gb (1Gx8) 3200,dram,80.0000,24.2000,45.3570,0.79,trendforce
 2026-09-07,DDR4 8Gb (1Gx8) eTT,dram,6.0000,4.8500,4.9500,1.85,trendforce
 2026-09-07,DDR3 4Gb 512Mx8 1600/1866,dram,19.8000,9.7000,13.8100,0.00,trendforce
+2026-09-07,DDR5 RDIMM 32GB 4800/5600,dram,,,1908.0000,6.00,dramexchange_chart_digitized
 2026-09-08,DDR5 16Gb (2Gx8) 4800/5600,dram,67.0000,38.5000,54.3330,0.06,trendforce
 2026-09-08,DDR5 16Gb (2Gx8) eTT,dram,25.0000,23.0000,24.0000,0.00,trendforce
 2026-09-08,DDR4 16Gb (2Gx8) 3200,dram,120.0000,43.5000,91.7500,-1.61,trendforce
@@ -811,6 +849,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-09-14,DDR4 8Gb (1Gx8) 3200,dram,80.0000,24.7000,45.5710,0.79,trendforce
 2026-09-14,DDR4 8Gb (1Gx8) eTT,dram,6.3000,5.3000,5.4000,1.70,trendforce
 2026-09-14,DDR3 4Gb 512Mx8 1600/1866,dram,19.8000,9.7500,13.8100,0.00,trendforce
+2026-09-14,DDR5 RDIMM 32GB 4800/5600,dram,,,2045.0000,7.18,dramexchange_chart_digitized
 2026-09-15,DDR5 16Gb (2Gx8) 4800/5600,dram,66.5000,39.0000,54.4000,0.12,trendforce
 2026-09-15,DDR5 16Gb (2Gx8) eTT,dram,25.2000,23.4000,24.3000,0.41,trendforce
 2026-09-15,DDR4 16Gb (2Gx8) 3200,dram,120.0000,44.5000,89.1250,-0.14,trendforce
@@ -846,6 +885,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-09-21,DDR4 8Gb (1Gx8) 3200,dram,83.0000,23.9000,46.0360,0.00,trendforce
 2026-09-21,DDR4 8Gb (1Gx8) eTT,dram,6.4500,5.7500,5.8800,1.91,trendforce
 2026-09-21,DDR3 4Gb 512Mx8 1600/1866,dram,19.7000,9.7000,13.7800,0.00,trendforce
+2026-09-21,DDR5 RDIMM 32GB 4800/5600,dram,2400.0000,2000.0000,2100.0000,2.44,trendforce
 2026-09-22,DDR5 16Gb (2Gx8) 4800/5600,dram,68.0000,41.5000,57.1670,0.41,trendforce
 2026-09-22,DDR5 16Gb (2Gx8) eTT,dram,26.3000,24.0000,25.0000,0.81,trendforce
 2026-09-22,DDR4 16Gb (2Gx8) 3200,dram,119.5000,45.5000,84.5000,-0.59,trendforce
@@ -874,6 +914,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-09-28,DDR4 8Gb (1Gx8) 3200,dram,84.0000,24.8000,46.2140,0.23,trendforce
 2026-09-28,DDR4 8Gb (1Gx8) eTT,dram,6.4000,5.6000,5.8700,0.00,trendforce
 2026-09-28,DDR3 4Gb 512Mx8 1600/1866,dram,19.7000,9.7000,13.7320,-0.17,trendforce
+2026-09-28,DDR5 RDIMM 32GB 4800/5600,dram,,,2167.0000,3.19,dramexchange_chart_digitized
 2026-09-29,DDR5 16Gb (2Gx8) 4800/5600,dram,69.5000,43.5000,57.8330,0.00,trendforce
 2026-09-29,DDR5 16Gb (2Gx8) eTT,dram,27.8000,25.4000,25.9000,0.78,trendforce
 2026-09-29,DDR4 16Gb (2Gx8) 3200,dram,118.0000,45.0000,83.6600,0.00,trendforce
@@ -909,6 +950,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-10-05,DDR4 8Gb (1Gx8) 3200,dram,85.0000,24.8000,46.3210,0.00,trendforce
 2026-10-05,DDR4 8Gb (1Gx8) eTT,dram,6.3500,5.7500,5.9500,0.17,trendforce
 2026-10-05,DDR3 4Gb 512Mx8 1600/1866,dram,19.7000,9.7000,13.7200,0.00,trendforce
+2026-10-05,DDR5 RDIMM 32GB 4800/5600,dram,,,2180.0000,0.60,dramexchange_chart_digitized
 2026-10-06,DDR5 16Gb (2Gx8) 4800/5600,dram,69.8000,43.6000,58.1670,0.17,trendforce
 2026-10-06,DDR5 16Gb (2Gx8) eTT,dram,28.0000,25.7000,26.3000,0.00,trendforce
 2026-10-06,DDR4 16Gb (2Gx8) 3200,dram,117.0000,45.4000,83.5880,0.00,trendforce
@@ -944,6 +986,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-10-12,DDR4 8Gb (1Gx8) 3200,dram,85.5000,25.0000,46.0790,-0.23,trendforce
 2026-10-12,DDR4 8Gb (1Gx8) eTT,dram,6.3000,5.8000,5.9600,0.00,trendforce
 2026-10-12,DDR3 4Gb 512Mx8 1600/1866,dram,19.7000,9.8000,13.7090,0.00,trendforce
+2026-10-12,DDR5 RDIMM 32GB 4800/5600,dram,,,2190.0000,0.46,dramexchange_chart_digitized
 2026-10-13,DDR5 16Gb (2Gx8) 4800/5600,dram,70.5000,45.5000,59.9000,0.79,trendforce
 2026-10-13,DDR5 16Gb (2Gx8) eTT,dram,28.5000,26.5000,27.2000,0.74,trendforce
 2026-10-13,DDR4 16Gb (2Gx8) 3200,dram,119.0000,45.6000,83.8580,0.06,trendforce
@@ -979,6 +1022,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-10-19,DDR4 8Gb (1Gx8) 3200,dram,85.0000,24.8000,45.9710,0.00,trendforce
 2026-10-19,DDR4 8Gb (1Gx8) eTT,dram,6.2500,5.8000,5.9600,-0.13,trendforce
 2026-10-19,DDR3 4Gb 512Mx8 1600/1866,dram,20.8000,9.9000,13.7510,0.00,trendforce
+2026-10-19,DDR5 RDIMM 32GB 4800/5600,dram,,,2171.0000,-0.87,dramexchange_chart_digitized
 2026-10-20,DDR5 16Gb (2Gx8) 4800/5600,dram,71.0000,46.5000,60.7000,0.11,trendforce
 2026-10-20,DDR5 16Gb (2Gx8) eTT,dram,30.0000,28.0000,28.5000,0.71,trendforce
 2026-10-20,DDR4 16Gb (2Gx8) 3200,dram,117.0000,45.8000,83.3640,-0.06,trendforce
@@ -1014,6 +1058,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-10-26,DDR4 8Gb (1Gx8) 3200,dram,85.0000,25.5000,47.0000,-0.23,trendforce
 2026-10-26,DDR4 8Gb (1Gx8) eTT,dram,6.2000,5.8000,5.9700,0.00,trendforce
 2026-10-26,DDR3 4Gb 512Mx8 1600/1866,dram,21.0000,9.9000,13.8420,0.00,trendforce
+2026-10-26,DDR5 RDIMM 32GB 4800/5600,dram,,,2170.0000,-0.05,dramexchange_chart_digitized
 2026-10-27,DDR5 16Gb (2Gx8) 4800/5600,dram,72.5000,47.2000,61.3330,0.00,trendforce
 2026-10-27,DDR5 16Gb (2Gx8) eTT,dram,30.2000,28.6000,29.3000,0.34,trendforce
 2026-10-27,DDR4 16Gb (2Gx8) 3200,dram,115.0000,45.6000,82.6230,0.00,trendforce
@@ -1049,6 +1094,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-11-02,DDR4 8Gb (1Gx8) 3200,dram,84.0000,26.0000,46.8210,-0.09,trendforce
 2026-11-02,DDR4 8Gb (1Gx8) eTT,dram,6.1500,5.7500,5.9500,-0.17,trendforce
 2026-11-02,DDR3 4Gb 512Mx8 1600/1866,dram,21.0000,10.0000,14.0780,0.00,trendforce
+2026-11-02,DDR5 RDIMM 32GB 4800/5600,dram,,,2039.0000,-6.04,dramexchange_chart_digitized
 2026-11-03,DDR5 16Gb (2Gx8) 4800/5600,dram,73.5000,46.8000,61.5000,0.00,trendforce
 2026-11-03,DDR5 16Gb (2Gx8) eTT,dram,31.0000,29.2000,30.0000,0.00,trendforce
 2026-11-03,DDR4 16Gb (2Gx8) 3200,dram,117.0000,45.5000,82.7190,0.00,trendforce
@@ -1084,6 +1130,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-11-09,DDR4 8Gb (1Gx8) 3200,dram,82.0000,25.0000,45.2140,-0.86,trendforce
 2026-11-09,DDR4 8Gb (1Gx8) eTT,dram,5.9500,5.5000,5.7200,-0.35,trendforce
 2026-11-09,DDR3 4Gb 512Mx8 1600/1866,dram,21.0000,9.9000,13.8300,-0.51,trendforce
+2026-11-09,DDR5 RDIMM 32GB 4800/5600,dram,,,1953.0000,-4.22,dramexchange_chart_digitized
 2026-11-10,DDR5 16Gb (2Gx8) 4800/5600,dram,72.5000,46.0000,60.1670,0.00,trendforce
 2026-11-10,DDR5 16Gb (2Gx8) eTT,dram,31.5000,29.6000,30.3000,0.17,trendforce
 2026-11-10,DDR4 16Gb (2Gx8) 3200,dram,114.0000,45.0000,79.9900,-0.31,trendforce
@@ -1119,6 +1166,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-11-16,DDR4 8Gb (1Gx8) 3200,dram,81.0000,24.7000,44.3570,-0.40,trendforce
 2026-11-16,DDR4 8Gb (1Gx8) eTT,dram,5.8500,5.3000,5.5800,-0.54,trendforce
 2026-11-16,DDR3 4Gb 512Mx8 1600/1866,dram,21.2000,9.6500,13.7790,0.15,trendforce
+2026-11-16,DDR5 RDIMM 32GB 4800/5600,dram,,,1874.0000,-4.05,dramexchange_chart_digitized
 2026-11-17,DDR5 16Gb (2Gx8) 4800/5600,dram,72.0000,45.3000,60.3330,0.00,trendforce
 2026-11-17,DDR5 16Gb (2Gx8) eTT,dram,31.5000,30.0000,30.7000,0.33,trendforce
 2026-11-17,DDR4 16Gb (2Gx8) 3200,dram,112.0000,44.9000,79.1250,-0.32,trendforce
@@ -1154,6 +1202,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-11-23,DDR4 8Gb (1Gx8) 3200,dram,78.0000,24.4000,43.5360,-0.49,trendforce
 2026-11-23,DDR4 8Gb (1Gx8) eTT,dram,5.7000,5.1500,5.4300,-0.73,trendforce
 2026-11-23,DDR3 4Gb 512Mx8 1600/1866,dram,21.0000,9.4500,13.7710,0.00,trendforce
+2026-11-23,DDR5 RDIMM 32GB 4800/5600,dram,,,1660.0000,-11.42,dramexchange_chart_digitized
 2026-11-24,DDR5 16Gb (2Gx8) 4800/5600,dram,72.0000,45.5000,60.8330,0.22,trendforce
 2026-11-24,DDR5 16Gb (2Gx8) eTT,dram,32.0000,30.3000,31.0000,0.00,trendforce
 2026-11-24,DDR4 16Gb (2Gx8) 3200,dram,109.0000,43.0000,78.2500,-0.32,trendforce
@@ -1182,6 +1231,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-11-27,DDR4 8Gb (1Gx8) 3200,dram,77.0000,24.2000,42.7140,-0.95,trendforce
 2026-11-27,DDR4 8Gb (1Gx8) eTT,dram,5.6000,5.0500,5.3100,-0.38,trendforce
 2026-11-27,DDR3 4Gb 512Mx8 1600/1866,dram,22.0000,9.2000,13.7650,0.42,trendforce
+2026-11-30,DDR5 RDIMM 32GB 4800/5600,dram,,,1565.0000,-5.72,trendforce_implied_from_wow
 2026-12-01,DDR5 16Gb (2Gx8) 4800/5600,dram,71.0000,44.0000,59.8330,-0.28,trendforce
 2026-12-01,DDR5 16Gb (2Gx8) eTT,dram,32.0000,30.6000,30.9500,0.00,trendforce
 2026-12-01,DDR4 16Gb (2Gx8) 3200,dram,105.0000,42.0000,75.8750,-0.33,trendforce
@@ -1210,6 +1260,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-12-04,DDR4 8Gb (1Gx8) 3200,dram,73.0000,24.0000,41.1070,-0.22,trendforce
 2026-12-04,DDR4 8Gb (1Gx8) eTT,dram,5.4000,4.8500,5.0800,-0.98,trendforce
 2026-12-04,DDR3 4Gb 512Mx8 1600/1866,dram,22.5000,9.1500,13.7650,0.00,trendforce
+2026-12-07,DDR5 RDIMM 32GB 4800/5600,dram,1450.0000,1280.0000,1365.0000,-12.78,trendforce
 2026-12-08,DDR5 16Gb (2Gx8) 4800/5600,dram,70.0000,39.0000,56.8330,-0.47,trendforce
 2026-12-08,DDR5 16Gb (2Gx8) eTT,dram,32.0000,30.5000,30.8500,0.00,trendforce
 2026-12-08,DDR4 16Gb (2Gx8) 3200,dram,102.0000,40.5000,73.0000,-0.34,trendforce
@@ -1231,6 +1282,7 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-12-11,DDR4 8Gb (1Gx8) 3200,dram,70.0000,24.0000,40.3210,-0.70,trendforce
 2026-12-11,DDR4 8Gb (1Gx8) eTT,dram,5.0000,4.5000,4.8200,-1.27,trendforce
 2026-12-11,DDR3 4Gb 512Mx8 1600/1866,dram,22.5000,9.1000,13.7650,0.00,trendforce
+2026-12-14,DDR5 RDIMM 32GB 4800/5600,dram,1400.0000,1150.0000,1320.0000,-3.30,trendforce
 2026-12-15,DDR5 16Gb (2Gx8) 4800/5600,dram,66.0000,37.0000,53.2000,-1.48,trendforce
 2026-12-15,DDR5 16Gb (2Gx8) eTT,dram,32.0000,30.0000,30.6000,-0.33,trendforce
 2026-12-15,DDR4 16Gb (2Gx8) 3200,dram,98.0000,39.8000,69.0000,-0.90,trendforce
@@ -1266,7 +1318,6 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-12-21,DDR4 8Gb (1Gx8) 3200,dram,62.0000,23.4000,38.8000,-0.51,trendforce
 2026-12-21,DDR4 8Gb (1Gx8) eTT,dram,4.6500,4.0500,4.4000,-1.35,trendforce
 2026-12-21,DDR3 4Gb 512Mx8 1600/1866,dram,23.5000,9.1500,13.8490,0.00,trendforce
-2026-12-14,DDR5 RDIMM 32GB 4800/5600,dram,1400.0000,1150.0000,1320.0000,-3.30,trendforce
 2026-12-22,DDR5 16Gb (2Gx8) 4800/5600,dram,63.0000,34.5000,50.1670,-1.31,trendforce
 2026-12-22,DDR5 16Gb (2Gx8) eTT,dram,31.8000,28.7000,30.0000,0.00,trendforce
 2026-12-22,DDR4 16Gb (2Gx8) 3200,dram,94.0000,37.0000,66.0000,-0.38,trendforce
