@@ -4,10 +4,16 @@ on:
   schedule:
     # Run at 13:30 UTC (9:30 AM EDT / 10:30 AM EST)
     - cron: '30 13 * * 1-5'
+    # Backup run in case GitHub delays or drops the first one (scrape dedups; email sends at most once a week)
+    - cron: '15 22 * * 1-5'
   workflow_dispatch:  # Manual trigger for testing
 
 permissions:
   contents: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -35,12 +41,20 @@ jobs:
           git diff --staged --quiet || git commit -m "Update memory spot prices $(date -u +%Y-%m-%d)"
           git push
 
-      - name: Send weekly email report (Mondays, or manual runs)
+      - name: Send weekly email report (first run each week, or manual runs)
         run: |
-          if [ "$(date -u +%u)" = "1" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          LAST=$(cat data/last_email_sent.txt 2>/dev/null || echo 1970-01-01)
+          MONDAY=$(date -u -d "today - $(( $(date -u +%u) - 1 )) days" +%Y-%m-%d)
+          echo "Last email sent: $LAST; this week's Monday: $MONDAY"
+          if [[ "$LAST" < "$MONDAY" ]] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             python main.py email
+            date -u +%Y-%m-%d > data/last_email_sent.txt
+            git add data/last_email_sent.txt
+            git commit -m "Record weekly email sent $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
           else
-            echo "Not Monday — skipping email (prices still scraped daily)."
+            echo "Weekly email already sent on $LAST — skipping (prices still scraped)."
           fi
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
