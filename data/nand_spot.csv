@@ -286,3 +286,5 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-12-14,512Gb TLC,nand,14.0000,7.5000,9.3750,-6.89,trendforce
 2026-12-14,256Gb TLC,nand,14.0000,7.5000,11.5710,-8.86,trendforce
 2026-12-14,128Gb TLC,nand,15.0000,8.0000,9.9670,0.00,trendforce
+2026-12-21,512Gb TLC,nand,14.0000,7.8000,9.2360,-1.48,trendforce
+2026-12-21,256Gb TLC,nand,13.0000,7.0000,10.8930,-5.86,trendforce
