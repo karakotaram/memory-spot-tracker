@@ -26,13 +26,19 @@ HEADERS = {
 
 # Tables we want to scrape, identified by the text in their price-title div
 DRAM_TABLES = {"DRAM Spot Price", "Module Spot Price"}
-NAND_TABLES = {"NAND Flash Spot Price", "Wafer Spot Price"}
+NAND_TABLES = {"Wafer Spot Price"}
 
-# Optional per-table product allowlists. Tables not listed here keep every row.
-# Module Spot Price (updated weekly) also lists DDR5/DDR4 UDIMMs; we only track the
-# server module, the most direct enterprise DRAM spot quote on the page.
-TABLE_PRODUCT_FILTERS = {
-    "Module Spot Price": {"DDR5 RDIMM 32GB 4800/5600"},
+# Enterprise-relevant products only (Dec 2026). Everything else on these pages is
+# ignored; earlier history for dropped products stays in the CSVs.
+#   - DDR5 RDIMM 32GB: server module spot (weekly) — most direct server DRAM gauge
+#   - DDR5 16Gb chip: chip used in server/client modules (daily)
+#   - 512Gb / 256Gb TLC wafer: closest free NAND quote (weekly; channel market, a weak
+#     proxy for enterprise SSD contract pricing)
+TRACKED_PRODUCTS = {
+    "DDR5 RDIMM 32GB 4800/5600",
+    "DDR5 16Gb (2Gx8) 4800/5600",
+    "512Gb TLC",
+    "256Gb TLC",
 }
 
 
@@ -157,9 +163,7 @@ def _scrape_page(url: str, target_tables: set[str], category: str) -> list[Price
             continue
 
         section_records = _scrape_table(table, date, category)
-        for table_name, allowed in TABLE_PRODUCT_FILTERS.items():
-            if table_name in title:
-                section_records = [r for r in section_records if r.product in allowed]
+        section_records = [r for r in section_records if r.product in TRACKED_PRODUCTS]
         logger.info(f"Scraped {len(section_records)} records from '{title}' (date: {date})")
         records.extend(section_records)
 

@@ -1,4 +1,4 @@
-"""Render YTD indexed price charts (PNG bytes) for embedding in the daily email.
+"""Render trailing-6-month indexed price charts (PNG bytes) for the weekly email.
 
 Emails can't run JavaScript, so the interactive Chart.js views on the website are
 reproduced here as static images. They mirror the site's look: the same
@@ -9,7 +9,7 @@ import csv
 import io
 import logging
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import matplotlib
@@ -17,6 +17,8 @@ import matplotlib
 matplotlib.use("Agg")  # headless backend for CI
 import matplotlib.dates as mdates  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
+
+from scraper.trendforce import TRACKED_PRODUCTS  # noqa: E402
 
 logger = logging.getLogger(__name__)
 
@@ -56,6 +58,8 @@ def _read_series(csv_path: Path, cutoff: str):
             if not r.get("date") or r["date"] < cutoff:
                 continue
             product = PRODUCT_ALIASES.get(r["product"], r["product"])
+            if product not in TRACKED_PRODUCTS:
+                continue
             try:
                 avg = float(r["session_avg"])
             except (TypeError, ValueError):
@@ -132,17 +136,19 @@ def _render(series, title: str):
     return buf.getvalue()
 
 
-def generate_ytd_charts():
-    """Return {cid: png_bytes} for the DRAM and NAND YTD indexed charts.
+LOOKBACK_DAYS = 182  # trailing ~6 months
+
+
+def generate_charts():
+    """Return {cid: png_bytes} for the DRAM and NAND trailing-6-month indexed charts.
 
     Never raises — on any failure the offending chart is skipped so the email
     still sends with its tables intact.
     """
-    year = datetime.now(timezone.utc).year
-    cutoff = f"{year}-01-01"
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=LOOKBACK_DAYS)).strftime("%Y-%m-%d")
     specs = [
-        ("dram_chart", DATA_DIR / "dram_spot.csv", f"DRAM — {year} YTD relative performance"),
-        ("nand_chart", DATA_DIR / "nand_spot.csv", f"NAND flash — {year} YTD relative performance"),
+        ("dram_chart", DATA_DIR / "dram_spot.csv", "DRAM — last 6 months, indexed"),
+        ("nand_chart", DATA_DIR / "nand_spot.csv", "NAND (TLC wafer) — last 6 months, indexed"),
     ]
     out = {}
     for cid, path, title in specs:

@@ -12,15 +12,15 @@
 <!-- Header -->
 <tr>
 <td style="background-color:#1a1a2e; padding:24px 30px;">
-  <h1 style="margin:0; color:#ffffff; font-size:20px; font-weight:600;">Memory Spot Price Update</h1>
-  <p style="margin:6px 0 0; color:#a0a0b0; font-size:13px;">Report generated {{report_date}} &middot; Source: TrendForce</p>
+  <h1 style="margin:0; color:#ffffff; font-size:20px; font-weight:600;">Weekly Memory Price Update</h1>
+  <p style="margin:6px 0 0; color:#a0a0b0; font-size:13px;">Week of {{report_date}} &middot; Enterprise-relevant spot prices &middot; Source: TrendForce</p>
 </td>
 </tr>
 
 <!-- Summary -->
 <tr>
 <td style="padding:20px 30px 10px;">
-  <h2 style="margin:0 0 4px; color:#1a1a2e; font-size:16px; border-bottom:2px solid #e0e0e0; padding-bottom:8px;">DRAM Spot Prices</h2>
+  <h2 style="margin:0 0 4px; color:#1a1a2e; font-size:16px; border-bottom:2px solid #e0e0e0; padding-bottom:8px;">DRAM &mdash; server memory</h2>
 </td>
 </tr>
 <tr>
@@ -33,10 +33,10 @@
   <table width="100%" cellpadding="8" cellspacing="0" style="border-collapse:collapse; font-size:13px;">
     <tr style="background-color:#f8f9fa;">
       <th align="left" style="padding:8px; border-bottom:1px solid #dee2e6; color:#495057;">Product</th>
-      <th align="right" style="padding:8px; border-bottom:1px solid #dee2e6; color:#495057;">Avg ($)</th>
-      <th align="right" style="padding:8px; border-bottom:1px solid #dee2e6; color:#495057;">Range ($)</th>
-      <th align="right" style="padding:8px; border-bottom:1px solid #dee2e6; color:#495057;">Change</th>
-      <th align="right" style="padding:8px; border-bottom:1px solid #dee2e6; color:#495057;">Last Updated</th>
+      <th align="right" style="padding:8px; border-bottom:1px solid #dee2e6; color:#495057;">Latest ($)</th>
+      <th align="right" style="padding:8px; border-bottom:1px solid #dee2e6; color:#495057;">1W</th>
+      <th align="right" style="padding:8px; border-bottom:1px solid #dee2e6; color:#495057;">3M</th>
+      <th align="right" style="padding:8px; border-bottom:1px solid #dee2e6; color:#495057;">As of</th>
     </tr>
     {{dram_rows}}
   </table>
@@ -46,7 +46,7 @@
 <!-- NAND Section -->
 <tr>
 <td style="padding:20px 30px 10px;">
-  <h2 style="margin:0 0 4px; color:#1a1a2e; font-size:16px; border-bottom:2px solid #e0e0e0; padding-bottom:8px;">NAND Flash Spot Prices</h2>
+  <h2 style="margin:0 0 4px; color:#1a1a2e; font-size:16px; border-bottom:2px solid #e0e0e0; padding-bottom:8px;">NAND &mdash; TLC wafer</h2>
 </td>
 </tr>
 <tr>
@@ -59,13 +59,14 @@
   <table width="100%" cellpadding="8" cellspacing="0" style="border-collapse:collapse; font-size:13px;">
     <tr style="background-color:#f8f9fa;">
       <th align="left" style="padding:8px; border-bottom:1px solid #dee2e6; color:#495057;">Product</th>
-      <th align="right" style="padding:8px; border-bottom:1px solid #dee2e6; color:#495057;">Avg ($)</th>
-      <th align="right" style="padding:8px; border-bottom:1px solid #dee2e6; color:#495057;">Range ($)</th>
-      <th align="right" style="padding:8px; border-bottom:1px solid #dee2e6; color:#495057;">Change</th>
-      <th align="right" style="padding:8px; border-bottom:1px solid #dee2e6; color:#495057;">Last Updated</th>
+      <th align="right" style="padding:8px; border-bottom:1px solid #dee2e6; color:#495057;">Latest ($)</th>
+      <th align="right" style="padding:8px; border-bottom:1px solid #dee2e6; color:#495057;">1W</th>
+      <th align="right" style="padding:8px; border-bottom:1px solid #dee2e6; color:#495057;">3M</th>
+      <th align="right" style="padding:8px; border-bottom:1px solid #dee2e6; color:#495057;">As of</th>
     </tr>
     {{nand_rows}}
   </table>
+  <p style="margin:8px 0 0; color:#6c757d; font-size:11px;">TLC wafer spot is the module-maker channel market and has diverged from enterprise SSD contract pricing (e.g., FQ4 '26: 512Gb TLC &minus;5% vs. Micron NAND ASP +30%). Treat as a weak NAND gauge.</p>
 </td>
 </tr>
 
@@ -93,7 +94,7 @@
 <tr>
 <td style="padding:20px 30px; border-top:1px solid #e0e0e0; margin-top:20px;">
   <p style="margin:0; color:#888; font-size:11px;">
-    Memory prices sourced from TrendForce. Equity prices from Yahoo Finance. Prices in USD.
+    Memory prices sourced from TrendForce (DRAMeXchange). Equity prices from Yahoo Finance. Prices in USD. 1W/3M = change vs. the latest print on or before 7/91 days earlier.
     <br>This is an automated report from the Memory Spot Price Tracker.
   </p>
 </td>

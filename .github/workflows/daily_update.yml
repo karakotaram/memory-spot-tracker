@@ -35,8 +35,13 @@ jobs:
           git diff --staged --quiet || git commit -m "Update memory spot prices $(date -u +%Y-%m-%d)"
           git push
 
-      - name: Send email report
-        run: python main.py email
+      - name: Send weekly email report (Mondays, or manual runs)
+        run: |
+          if [ "$(date -u +%u)" = "1" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python main.py email
+          else
+            echo "Not Monday — skipping email (prices still scraped daily)."
+          fi
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}

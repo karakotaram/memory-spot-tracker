@@ -112,15 +112,8 @@ def cmd_scrape():
 
 
 def cmd_email():
-    """Send daily email report."""
-    from email_report.sender import send_daily_report
-
-    if not LATEST_JSON.exists():
-        logger.error("No latest.json found. Run 'scrape' first.")
-        sys.exit(1)
-
-    with open(LATEST_JSON) as f:
-        latest = json.load(f)
+    """Send the weekly email report (built from the CSV history)."""
+    from email_report.sender import send_weekly_report
 
     recipients = os.environ.get("EMAIL_RECIPIENTS", "")
     if not recipients:
@@ -128,7 +121,7 @@ def cmd_email():
         sys.exit(1)
 
     recipient_list = [r.strip() for r in recipients.split(",") if r.strip()]
-    send_daily_report(latest, recipient_list)
+    send_weekly_report(recipient_list)
     logger.info(f"Email sent to {len(recipient_list)} recipients")
 
 

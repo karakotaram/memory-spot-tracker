@@ -12,6 +12,14 @@ const PRODUCT_ALIASES = {
     'DDR5 16G (2Gx8) 4800/5600': 'DDR5 16Gb (2Gx8) 4800/5600',
 };
 
+// Enterprise-relevant products only (matches scraper.trendforce.TRACKED_PRODUCTS).
+const TRACKED_PRODUCTS = new Set([
+    'DDR5 RDIMM 32GB 4800/5600',
+    'DDR5 16Gb (2Gx8) 4800/5600',
+    '512Gb TLC',
+    '256Gb TLC',
+]);
+
 let dramData = [];
 let nandData = [];
 let currentCategory = 'dram';
@@ -87,6 +95,8 @@ async function init() {
         [dramData, nandData].forEach(rows => rows.forEach(r => {
             if (r.product && PRODUCT_ALIASES[r.product]) r.product = PRODUCT_ALIASES[r.product];
         }));
+        dramData = dramData.filter(r => TRACKED_PRODUCTS.has(r.product));
+        nandData = nandData.filter(r => TRACKED_PRODUCTS.has(r.product));
         updateLastUpdated();
         renderAll();
     } catch (err) {
