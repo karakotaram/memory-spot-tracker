@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "records": [
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "product": "DDR5 16Gb (2Gx8) 4800/5600",
       "category": "dram",
-      "daily_high": 62.0,
-      "daily_low": 34.5,
-      "session_avg": 49.167,
-      "session_change_pct": 0.0,
+      "daily_high": 61.0,
+      "daily_low": 34.0,
+      "session_avg": 49.141,
+      "session_change_pct": -0.05,
       "source": "trendforce"
     },
     {
