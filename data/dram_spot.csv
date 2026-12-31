@@ -1343,3 +1343,4 @@ date,product,category,daily_high,daily_low,session_avg,session_change_pct,source
 2026-12-21,DDR5 RDIMM 32GB 4800/5600,dram,1300.0000,1100.0000,1235.0000,-6.44,trendforce
 2026-12-29,DDR5 16Gb (2Gx8) 4800/5600,dram,61.0000,34.0000,49.1410,-0.05,trendforce
 2026-12-30,DDR5 16Gb (2Gx8) 4800/5600,dram,61.0000,34.0000,48.3980,-1.51,trendforce
+2026-12-31,DDR5 16Gb (2Gx8) 4800/5600,dram,60.0000,33.5000,47.7290,-1.38,trendforce
